@@ -1,0 +1,7 @@
+微信年度档案 · wechat-yearbook
+解压后，将含 SKILL.md 的 wechat-yearbook 整个目录放入支持 Agent Skills 的智能体的技能目录。若工具支持本地技能导入，选择此目录。按工具要求刷新或新开会话。运行环境需要 Python 3.10+、Node.js 18+ 和文件读写权限，无需另购项目 API。
+将两份 ZIP 交给 Agent 或指定本机路径。聊天包内是 UTF-8 CSV，列名为时间、会话、发送者、类型、内容、消息ID。朋友圈包内有一份含 items 的 data.json。无需图片、视频或语音附件。
+示例：请用 wechat-yearbook 生成我的 2026 微信年度报告。本人在聊天里叫小满，报告署名小满。请将摘录脱敏。
+若聊天包确实只有好友单聊，可注明。需要时补充排除对象、话题或要求只概述。电脑浏览器打开 HTML，手机可用原网站导入 report.json。文件都是明文，请勿发到公开仓库。云端 AI 能接触所交资料，先移除不愿分享的数据。
+本项目使用非商业共享许可。原项目 https://github.com/xuan-visual/wechat-report-studio
+2026-12-31 改编，新增双页阅读、数据预处理及离线生成。assets/reader.html 是可直接修改的网页源文件，内含字体、样式与阅读脚本，无需构建。保留 __REPORT_JSON__ 插槽。references 为分析规则和虚拟结构示例，scripts 为脚本。修改后由 Agent 生成 JSON，再运行 node scripts/render.cjs report.json report.html。不要上传个人成品。
