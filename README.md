@@ -31,4 +31,4 @@
 
 在 assets/reader.html 调整视觉，在 references/analysis.md 修改分析要求。修改统计字段时请同步检查 references/report.template.json、scripts/prepare.py 和 scripts/render.cjs。
 
-基于 [Our Chat Archive](https://github.com/xuan-visual/wechat-report-studio) 改编。允许在非商业条件下修改和分享，具体以 [LICENSE](LICENSE) 为准。朱雀仿宋字体遵循 [SIL OFL](FONT-LICENSE.txt)。公开版不含原站背景音乐和花体标题图。
+基于 [Our Chat Archive](https://github.com/xuan-visual/wechat-report-studio) 改编。允许在非商业条件下修改和分享，具体以 [LICENSE](LICENSE) 为准。朱雀仿宋字体遵循 [SIL OFL](FONT-LICENSE.txt)。网页模板内嵌原站背景音乐与花体标题图。打开报告后，点击档案即可触发音乐，右上角可静音。音乐与标题图不单独授予再分发许可。
